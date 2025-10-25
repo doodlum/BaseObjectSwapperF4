@@ -48,10 +48,8 @@ namespace FormSwap
 		} else {  // return random element from set
 			auto& set = std::get<FormIDSet>(formIDSet);
 
-			const auto setEnd = std::distance(set.begin(), set.end()) - 1;
-			const auto randIt = BOS_RNG(chance.chanceType, a_ref).generate<std::int64_t>(0, setEnd);
 
-			return RE::TESForm::GetFormByID<RE::TESBoundObject>(*std::next(set.begin(), randIt));
+			return RE::TESForm::GetFormByID<RE::TESBoundObject>(*std::next(set.begin(), 0));
 		}
 	}
 

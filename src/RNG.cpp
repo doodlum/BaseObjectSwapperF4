@@ -50,13 +50,8 @@ Chance::Chance(const std::string& a_str)
 	}
 }
 
-bool Chance::PassedChance(const RE::TESObjectREFR* a_ref) const
+bool Chance::PassedChance(const RE::TESObjectREFR* ) const
 {
-	if (chanceValue < 100.0f) {
-		BOS_RNG rng(chanceType, a_ref);
-		if (const auto rngValue = rng.generate<float>(0.0f, 100.0f); rngValue > chanceValue) {
-			return false;
-		}
-	}
+
 	return true;
 }

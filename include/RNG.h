@@ -13,14 +13,6 @@ public:
 	BOS_RNG() = default;
 	BOS_RNG(CHANCE_TYPE a_type, const RE::TESObjectREFR* a_ref);
 
-	template <class T>
-	T generate(T a_min, T a_max) const
-	{
-		if (type == CHANCE_TYPE::kRandom) {
-			return SeedRNG().generate<T>(a_min, a_max);
-		}
-		return SeedRNG(seed).generate<T>(a_min, a_max);
-	}
 
 	// members
 	CHANCE_TYPE   type;

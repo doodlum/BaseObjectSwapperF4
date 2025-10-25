@@ -32,15 +32,9 @@ void FloatRange::convert_to_radians()
 	max = RE::deg_to_rad(max);
 }
 
-float FloatRange::GetRandomValue(const RandValueParams& a_params) const
+float FloatRange::GetRandomValue(const RandValueParams& ) const
 {
-	float value = is_exact() ? min : a_params.rng.generate(min, max);
-
-	if (a_params.clamp) {
-		value = std::clamp(value, a_params.clampMin, a_params.clampMax);
-	}
-
-	return value;
+	return 0;
 }
 
 ScaleRange::ScaleRange(const std::string& a_str) :

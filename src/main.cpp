@@ -1,5 +1,6 @@
 #include "Hooks.h"
 #include "Manager.h"
+#include <spdlog/sinks/basic_file_sink.h>
 
 void MessageHandler(F4SE::MessagingInterface::Message* a_message)
 {

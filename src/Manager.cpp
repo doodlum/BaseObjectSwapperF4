@@ -243,15 +243,15 @@ namespace FormSwap
 			swapData = get_swap_base(a_base, swapForms);
 		}
 
-		if (const auto swapLvlBase = swapData.first ? swapData.first->As<RE::TESLevItem>() : nullptr) {
-			if (a_ref->GetEncounterZone() == nullptr) {
-				RE::BSScrapArray<RE::CALCED_OBJECT> calcedObjects{};
-				swapLvlBase->CalculateCurrentFormListForRef(a_ref, calcedObjects, false);
-				if (calcedObjects.size() > 0) {
-					swapData.first = calcedObjects.front().object;
-				}
-			}
-		}
+		//if (const auto swapLvlBase = swapData.first ? swapData.first->As<RE::TESLevItem>() : nullptr) {
+		//	if (a_ref->GetEncounterZone() == nullptr) {
+		//		RE::BSScrapArray<RE::CALCED_OBJECT> calcedObjects{};
+		//		swapLvlBase->CalculateCurrentFormListForRef(a_ref, calcedObjects, false);
+		//		if (calcedObjects.size() > 0) {
+		//			swapData.first = calcedObjects.front().object;
+		//		}
+		//	}
+		//}
 
 		// get object properties
 		const auto get_properties = [&](const RE::TESForm* a_form) -> std::optional<ObjectProperties> {
